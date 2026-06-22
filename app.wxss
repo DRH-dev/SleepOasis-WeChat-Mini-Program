@@ -1,0 +1,89 @@
+/* app.wxss - 全局样式 */
+page {
+  background: #f5f0e8;
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  color: #333;
+  font-size: 28rpx;
+  line-height: 1.5;
+}
+
+/* PC 端适配：最大宽度 1200px 居中 */
+.page-container {
+  position: relative;
+  z-index: 0;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20rpx;
+  box-sizing: border-box;
+}
+
+/* 主题色变量（马卡龙色系 */
+.theme-gold { color: #d4a574; }
+.theme-green { color: #7fb069; }
+.theme-blue { color: #7fb3d5; }
+.theme-red { color: #e8a0a0; }
+.theme-brown { color: #a67c52; }
+
+/* 通用按钮 */
+.btn {
+  display: inline-block;
+  padding: 20rpx 40rpx;
+  background: #2d5a3d;
+  color: #fff;
+  border-radius: 40rpx;
+  font-size: 28rpx;
+  text-align: center;
+  line-height: 1;
+}
+
+.btn-secondary {
+  background: #d4a574;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2rpx solid #2d5a3d;
+  color: #2d5a3d;
+}
+
+/* 卡片容器 */
+.card {
+  background: #fff;
+  border-radius: 24rpx;
+  padding: 30rpx;
+  box-shadow: 0 4rpx 20rpx rgba(0, 0, 0, 0.06);
+  margin-bottom: 30rpx;
+}
+
+/* 模态框遮罩（确保覆盖 canvas 等原生组件） */
+.modal-mask {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  background: #fff;
+  border-radius: 30rpx;
+  padding: 50rpx;
+  min-width: 500rpx;
+  max-width: 600rpx;
+  text-align: center;
+}
+
+/* 可爱符号 */
+.cute-icon {
+  font-size: 40rpx;
+}
+
+/* 星星 */
+.rarity-star {
+  color: #ffb84d;
+}

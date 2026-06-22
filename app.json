@@ -1,0 +1,24 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/garden/garden",
+    "pages/stats/stats",
+    "pages/privacy/privacy"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#2d5a3d",
+    "navigationBarTitleText": "不眠绿洲 · 数字森林",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#f5f0e8"
+  },
+  "cloud": true,
+  "permission": {
+    "scope.camera": {
+      "desc": "用于挥手识别让森林同时开花"
+    }
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}
